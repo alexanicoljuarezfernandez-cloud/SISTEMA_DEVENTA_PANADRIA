@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Panel Empleado - DON EMILIO</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ❄️ Nieve -->
+  <div class="nieve"></div>
+
+  <!-- 🎄 Luces -->
+  <div class="luces-navidad">
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- 🎄 Árbol -->
+  <div class="arbol-navidad">🎄</div>
+
+  <!-- 🎅 Santa -->
+  <div class="santa">🎅</div>
+
+  <!-- Encabezado -->
+  <header class="panel-header">
+    <h1>👨‍🍳 Panel Empleado - DON EMILIO</h1>
+    <button class="btn-cerrar" onclick="cerrarSesion()">Cerrar Sesión</button>
+  </header>
+
+  <!-- Productos -->
+  <section>
+    <h2>🛒 Productos</h2>
+    <div class="grid-panes" id="productosEmpleado"></div>
+  </section>
+
+  <!-- Boleta -->
+  <section class="boleta-section">
+    <h2>🧾 Boleta</h2>
+
+    <div id="boleta" class="boleta-box">
+      <h3>DON EMILIO</h3>
+      <p>RUC: 12345678901</p>
+      <p>Dirección: Sullana - Piura</p>
+      <p>Fecha: <span id="fechaActual"></span></p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Producto</th>
+            <th>Precio</th>
+            <th>Cant.</th>
+            <th>Total</th>
+          </tr>
+        </thead>
+        <tbody id="detalleBoleta"></tbody>
+      </table>
+
+      <h3>Total: S/ <span id="totalVenta">0.00</span></h3>
+    </div>
+
+    <div class="botones-boleta">
+      <button onclick="imprimirBoleta()">🖨 Imprimir</button>
+      <button onclick="guardarVenta()">💾 Guardar Venta</button>
+      <button onclick="window.location.href='boleta.html'">📄 Ver Boleta</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #fff7ea;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background: #d48b32;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+header .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+}
+
+header .logo span {
+    color: #ffe7c2;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* INICIO */
+.inicio {
+    height: 90vh;
+    background: url('https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1400&q=80') no-repeat center/cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 50px;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+}
+
+.inicio h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.inicio .btn {
+    margin-top: 20px;
+    background: #d48b32;
+    padding: 12px 25px;
+    border-radius: 10px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* PRODUCTOS */
+.productos {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.grid {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.item {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform .3s;
+}
+
+.item:hover {
+    transform: scale(1.05);
+}
+
+.item img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* NOSOTROS */
+.nosotros {
+    padding: 50px 20px;
+    background: #fff1dc;
+    text-align: center;
+}
+
+/* UBICACIÓN */
+.ubicacion {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+/* CONTACTO */
+.contacto {
+    padding: 50px 20px;
+    background: #ffe9d0;
+    text-align: center;
+}
+
+.contacto-box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    margin: auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.whatsapp {
+    background: #25d366;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #d48b32;
+    color: white;
+    margin-top: 40px;
+}

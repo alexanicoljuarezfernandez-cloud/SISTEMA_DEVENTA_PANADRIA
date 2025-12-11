@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: url("https://images.unsplash.com/photo-1549045337-967927d923c1?auto=format&fit=crop&w=1400&q=80") 
+    no-repeat center/cover;
+}
+
+.login-container {
+    width: 350px;
+    background: white;
+    padding: 25px;
+    text-align: center;
+    margin: 100px auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.2);
+}
+
+h2 {
+    margin-bottom: 5px;
+}
+
+.sub {
+    margin-bottom: 20px;
+    color: #444;
+}
+
+label {
+    font-weight: bold;
+    float: left;
+    margin: 6px 0;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+}
+
+.btn {
+    background: #d48b32;
+    color: white;
+    padding: 12px;
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.captcha-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #eee;
+    padding: 8px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+#captcha {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.refresh {
+    background: #d48b32;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#mensaje {
+    margin-top: 10px;
+    color: red;
+    font-weight: bold;
+}
